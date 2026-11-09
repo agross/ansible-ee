@@ -7,15 +7,27 @@ ARG ANSIBLE_CORE_VERSION=2.22.0
 # running GitHub Actions.
 #
 # git: for actions/checkout to get the code.
+# tar, gzip, and zstd: for actions/cache to save and restore archives.
 # wget: required for the ansible/ansible-lint action.
 # python3-*: required for the modules I use in my playbooks.
 RUN dnf install --assumeyes \
                 git \
+                git-lfs \
+                gh \
+                jq \
                 wget \
                 openssh-clients \
                 sshpass \
+                rsync \
+                sudo \
+                file \
                 tar \
+                gzip \
+                zstd \
+                bzip2 \
+                xz \
                 python3-pip \
+                python3-libdnf5 \
                 python3-pyyaml \
                 python3-netaddr \
                 python3-passlib \
