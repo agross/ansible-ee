@@ -1,7 +1,7 @@
 FROM registry.fedoraproject.org/fedora-minimal:45
 
 # renovate: pypi=ansible-core
-ARG ANSIBLE_CORE_VERSION=2.22.0
+ARG ANSIBLE_CORE_VERSION=2.22.1
 
 # The following packages allow this image to be used as an ambient container
 # running GitHub Actions.
